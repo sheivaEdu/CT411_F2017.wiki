@@ -3,6 +3,8 @@
 
 ### Student work
 
+
+
 **Week one homework**
 _Using simple shapes in p5, create a self-portrait_
 
@@ -11,12 +13,16 @@ Your Name : [Homework Title Text](Yourlink.html)
 Your Name : [Homework Title Text](Yourlink.html)
 
 
+
+
 **Week two homework**
 _Create a pattern of your own design using a nested loop:_
 
 Your Name : [Homework Title Text](Yourlink.html)
 
 Your Name : [Homework Title Text](Yourlink.html)
+
+
 
 
 **Week three homework**
@@ -28,6 +34,8 @@ Your Name : [Homework Title Text](Yourlink.html)
 Your Name : [Homework Title Text](Yourlink.html)
 
 
+
+
 **Week four homework**
 _Use images, fonts, and/or the dist() function to represent or evoke a change in emotional state_
 
@@ -36,6 +44,8 @@ Your Name : [Homework Title Text](Yourlink.html)
 
 
 Your Name : [Homework Title Text](Yourlink.html)
+
+
 
 
 **Week five homework**
