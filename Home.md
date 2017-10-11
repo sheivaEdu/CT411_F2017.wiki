@@ -8,7 +8,7 @@
 **Week one homework**
 _Using simple shapes in p5, create a self-portrait_
 
-Sheiva Rezvani : [My Self Portrait](Yourlink.html) [Code](Yourlink.html)
+Sheiva Rezvani : [My Self Portrait](Yourlink.html) | [Code](Yourlink.html)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
