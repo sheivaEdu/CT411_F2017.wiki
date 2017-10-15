@@ -14,6 +14,8 @@ Janice Chen : [The Snowman](https://janicechen19.github.io/CT411_F2017/homework_
 
 Nell Dobbs: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/wk1_%20homework)
 
+Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code] (https://justinegiardina.github.io/CT411_designandinteraction/homeworklesson1_selfportrait/works/wk1_homework/index.html)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -30,6 +32,8 @@ Janice Chen : [Pattern w. Loops](https://janicechen19.github.io/CT411_F2017/home
 
 Nell Dobbs : [Orange Pattern](https://nelldobbs.github.io/HOMEWORK/codinghw_week3/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/codinghw_week3)
 
+Justine Giardina : [Nested Pattern] (https://justinegiardina.github.io/CT411_designandinteraction/ct411_week2homework/works/week2_inclass_02/index.html)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -41,6 +45,8 @@ _Use conditionals, mousePressed(), states and/or booleans to create "expressive 
 Janice Chen : [Expressive Eyes](https://janicechen19.github.io/CT411_F2017/homework_three/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_three)
 
 Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/eyescode) 
+
+Justine Giardina : [Expressive Eyes] (https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -57,6 +63,8 @@ Janice Chen : [Inside My Brain](https://janicechen19.github.io/CT411_F2017/homew
 
 Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
 
+Justine Giardina : [Bun (updated for assignment 5)] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -71,6 +79,8 @@ _Use clicking or hovering within a rectangle, the bouncing ball, and/or advanced
 Janice Chen : [Catch Me Game](https://janicechen19.github.io/CT411_F2017/homework_five/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_five)
 
 Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/hoversquarehw)
+
+Justine Giardina : [Bunv2] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
