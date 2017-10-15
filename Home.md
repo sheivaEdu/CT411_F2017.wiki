@@ -18,6 +18,7 @@ Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20ho
 
 Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js)
 
+Serena Ho : [Self Portrait]( https://sph2116.github.io/CT411_F17_classwork/hw1_self_portrait)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -36,6 +37,8 @@ Justine Giardina : [Nested Pattern] (https://justinegiardina.github.io/CT411_des
 
 Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js)
 
+Serena Ho : [Nested pattern]( https://sph2116.github.io/CT411_F17_classwork/homework2)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -51,6 +54,8 @@ Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Co
 Justine Giardina : [Expressive Eyes] (https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
 
 Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js)
+
+Serena Ho : [Expressive Eyes]( https://sph2116.github.io/CT411_F17_classwork/homework3)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -70,6 +75,9 @@ Justine Giardina : [Bun (updated for assignment 5)] (https://justinegiardina.git
 Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
 
+Serena Ho : [Mona Lisa]( https://sph2116.github.io/CT411_F17_classwork/homework4)
+
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -86,6 +94,7 @@ Justine Giardina : [Bunv2] (https://justinegiardina.github.io/CT411_designandint
 
 Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
 
+Serena Ho : [Mona Lisa with button]( https://sph2116.github.io/CT411_F17_classwork/homework5)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
