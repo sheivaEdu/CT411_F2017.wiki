@@ -16,7 +16,7 @@ Nell Dobbs: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework
 
 Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code] (https://justinegiardina.github.io/CT411_designandinteraction/homeworklesson1_selfportrait/works/wk1_homework/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js)
 
 
 Your Name : [Homework Title Text](Yourlink.html)
@@ -34,6 +34,8 @@ Nell Dobbs : [Orange Pattern](https://nelldobbs.github.io/HOMEWORK/codinghw_week
 
 Justine Giardina : [Nested Pattern] (https://justinegiardina.github.io/CT411_designandinteraction/ct411_week2homework/works/week2_inclass_02/index.html)
 
+Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -48,7 +50,7 @@ Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Co
 
 Justine Giardina : [Expressive Eyes] (https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -65,7 +67,7 @@ Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code] (htt
 
 Justine Giardina : [Bun (updated for assignment 5)] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
 
 Your Name : [Homework Title Text](Yourlink.html)
@@ -82,7 +84,7 @@ Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) |
 
 Justine Giardina : [Bunv2] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
 
 
 Your Name : [Homework Title Text](Yourlink.html)
