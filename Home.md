@@ -28,6 +28,8 @@ Patrick Obando : [Self Portrait] (https://obandopat.github.io/CT411_Fall2017/wee
 
 Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DESINTERWK1/)| [https://github.com/dleemo/CT411_DESINTER/blob/master/DESINTERWK1/sketch.js]
 
+Connor Hyman : [Self Portrait](https://connor-hyman.github.io/readyforit/assignment1_connorhyman/)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -51,6 +53,8 @@ Ayala Tiefenbrunn : [Nested Pattern](https://swiftasadoe.github.io/design_intera
 Patrick Obando : [Nested Loop] (https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
 
 Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js]
+
+Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignment2_connorhyman/)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -77,6 +81,8 @@ Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 Patrick Obando : [Eyes] (https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
 
 Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/Expressive_Eyes) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Expressive_Eyes/sketch.js]
+
+Connor Hyman : [Expressive Eyes](https://connor-hyman.github.io/readyforit/assignment3_connorhyman/)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -105,6 +111,8 @@ Patrick Obando : [Closeness](https://obandopat.github.io/CT411_Fall2017/week4_ho
 
 Dadryann Lee-Morris: [Emotional State](https://dleemo.github.io/CT411_DESINTER/AssignmentFour_Emotional State/empty-example) | [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentFour_Emotional%20State/empty-example/sketch.js]
 
+Connor Hyman : [Hover State](https://connor-hyman.github.io/readyforit/asignment4_connorhyman/)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -130,6 +138,8 @@ Ayala Tiefenbrunn : [A Gift](https://swiftasadoe.github.io/design_interaction/ho
 Patrick Obando : [Happyness and Sadness](https://obandopat.github.io/CT411_Fall2017/week5_homework03/)
 
 Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESINTER/Assignment_Five_Joy/) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Five_Joy/sketch.js]
+
+Connor Hyman : [Smile More!](https://connor-hyman.github.io/readyforit/assignment5_connorhyman/)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
