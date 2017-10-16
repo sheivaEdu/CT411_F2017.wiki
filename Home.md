@@ -20,7 +20,7 @@ Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk
 
 Serena Ho : [Self Portrait]( https://sph2116.github.io/CT411_F17_classwork/hw1_self_portrait)
 
-Chris Troiano: [Self Portrait](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week1_HW/) | [Code] (https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week1_HW/sketch.js)
+Chris Troiano: [Self Portrait](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week1_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week1_HW/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -41,7 +41,7 @@ Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/w
 
 Serena Ho : [Nested pattern]( https://sph2116.github.io/CT411_F17_classwork/homework2)
 
-Chris Troiano: [Nested pattern](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week2_HW/) | [Code] (https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week2_HW/sketch.js)
+Chris Troiano: [Nested pattern](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week2_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week2_HW/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -61,7 +61,7 @@ Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/
 
 Serena Ho : [Expressive Eyes]( https://sph2116.github.io/CT411_F17_classwork/homework3)
 
-Chris Troiano: [Expressive Eyes](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week3_HW/) | [Code] (https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week3_HW/sketch.js)
+Chris Troiano: [Expressive Eyes](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week3_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week3_HW/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -83,7 +83,7 @@ Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_
 
 Serena Ho : [Mona Lisa]( https://sph2116.github.io/CT411_F17_classwork/homework4)
 
-Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week4_HW/) | [Code] (https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week4_HW/sketch.js)
+Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week4_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week4_HW/sketch.js)
 
 
 Your Name : [Homework Title Text](Yourlink.html)
@@ -104,7 +104,7 @@ Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popc
 
 Serena Ho : [Mona Lisa with button]( https://sph2116.github.io/CT411_F17_classwork/homework5)
 
-Chris Troiano: [DVD](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week5_HW/) | [Code] (https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week5_HW/sketch.js)
+Chris Troiano: [DVD](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week5_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week5_HW/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
