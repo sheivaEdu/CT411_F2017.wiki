@@ -24,6 +24,8 @@ Chris Troiano: [Self Portrait](https://christopher-troiano.github.io/CT411_F2017
 
 Ayala Tiefenbrunn: [Self Portrait] (https://swiftasadoe.github.io/design_interaction/homeworkone_tiefenbrunn/index.html)
 
+Patrick Obando : [Self Portrait] (https://obandopat.github.io/CT411_Fall2017/week1_inclass/)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -46,6 +48,8 @@ Chris Troiano: [Nested pattern](https://christopher-troiano.github.io/CT411_F201
 
 Ayala Tiefenbrunn : [Nested Pattern](https://swiftasadoe.github.io/design_interaction/homeworktwo_tiefenbrunn/index.html)
 
+Patrick Obando : [Nested Loop] (https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -67,6 +71,8 @@ Serena Ho : [Expressive Eyes]( https://sph2116.github.io/CT411_F17_classwork/hom
 Chris Troiano: [Expressive Eyes](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week3_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week3_HW/sketch.js)
 
 Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
+
+Patrick Obando : [Eyes] (https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -93,6 +99,8 @@ Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/
 
 Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 
+Patrick Obando : [Closeness](https://obandopat.github.io/CT411_Fall2017/week4_homework01/)
+
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -115,6 +123,8 @@ Serena Ho : [Mona Lisa with button]( https://sph2116.github.io/CT411_F17_classwo
 Chris Troiano: [DVD](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week5_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week5_HW/sketch.js)
 
 Ayala Tiefenbrunn : [A Gift](https://swiftasadoe.github.io/design_interaction/homework5_tiefenbrunn/index.html)
+
+Patrick Obando : [Happyness and Sadness](https://obandopat.github.io/CT411_Fall2017/week5_homework03/)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
