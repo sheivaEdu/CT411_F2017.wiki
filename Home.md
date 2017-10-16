@@ -26,9 +26,9 @@ Ayala Tiefenbrunn: [Self Portrait] (https://swiftasadoe.github.io/design_interac
 
 Patrick Obando : [Self Portrait] (https://obandopat.github.io/CT411_Fall2017/week1_inclass/)
 
+Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DESINTERWK1/)| [https://github.com/dleemo/CT411_DESINTER/blob/master/DESINTERWK1/sketch.js]
+
 Your Name : [Homework Title Text](Yourlink.html)
-
-
 
 
 **Week two homework**
@@ -49,6 +49,8 @@ Chris Troiano: [Nested pattern](https://christopher-troiano.github.io/CT411_F201
 Ayala Tiefenbrunn : [Nested Pattern](https://swiftasadoe.github.io/design_interaction/homeworktwo_tiefenbrunn/index.html)
 
 Patrick Obando : [Nested Loop] (https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
+
+Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js]
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -74,6 +76,8 @@ Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 
 Patrick Obando : [Eyes] (https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
 
+Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/Expressive_Eyes) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Expressive_Eyes/sketch.js]
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -91,16 +95,15 @@ Justine Giardina : [Bun (updated for assignment 5)] (https://justinegiardina.git
 
 Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
-
 Serena Ho : [Mona Lisa]( https://sph2116.github.io/CT411_F17_classwork/homework4)
 
 Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week4_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week4_HW/sketch.js)
-
 
 Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 
 Patrick Obando : [Closeness](https://obandopat.github.io/CT411_Fall2017/week4_homework01/)
 
+Dadryann Lee-Morris: [Emotional State](https://dleemo.github.io/CT411_DESINTER/AssignmentFour_Emotional State/empty-example) | [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentFour_Emotional%20State/empty-example/sketch.js]
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -125,6 +128,8 @@ Chris Troiano: [DVD](https://christopher-troiano.github.io/CT411_F2017_p5/Troian
 Ayala Tiefenbrunn : [A Gift](https://swiftasadoe.github.io/design_interaction/homework5_tiefenbrunn/index.html)
 
 Patrick Obando : [Happyness and Sadness](https://obandopat.github.io/CT411_Fall2017/week5_homework03/)
+
+Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESINTER/Assignment_Five_Joy/) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Five_Joy/sketch.js]
 
 Your Name : [Homework Title Text](Yourlink.html)
 
