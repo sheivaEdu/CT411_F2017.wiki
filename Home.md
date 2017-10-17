@@ -30,6 +30,9 @@ Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DE
 
 Connor Hyman : [Self Portrait](https://connor-hyman.github.io/readyforit/assignment1_connorhyman/)
 
+Melissa DeOliveira : [Self Portrait](https://melissadeoliveira.github.io/designinteraction/week1_selfportrait/)|
+[https://github.com/melissadeoliveira/designinteraction/blob/master/week1_selfportrait/sketch.js]
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -55,6 +58,8 @@ Patrick Obando : [Nested Loop] (https://obandopat.github.io/CT411_Fall2017/week2
 Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js]
 
 Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignment2_connorhyman/)
+
+Melissa DeOliveira : [Nested Loop] (https://melissadeoliveira.github.io/designinteraction/hw_week2/)| (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week2/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -83,6 +88,8 @@ Patrick Obando : [Eyes] (https://obandopat.github.io/CT411_Fall2017/week3_homewo
 Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/Expressive_Eyes) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Expressive_Eyes/sketch.js]
 
 Connor Hyman : [Expressive Eyes](https://connor-hyman.github.io/readyforit/assignment3_connorhyman/)
+
+Melissa DeOliveira : [Expressive Eyes] (https://melissadeoliveira.github.io/designinteraction/hw_week_3/)| (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_3/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -113,6 +120,8 @@ Dadryann Lee-Morris: [Emotional State](https://dleemo.github.io/CT411_DESINTER/A
 
 Connor Hyman : [Hover State](https://connor-hyman.github.io/readyforit/asignment4_connorhyman/)
 
+Melissa DeOliveira : [Hover State] (https://melissadeoliveira.github.io/designinteraction/hw_week4v2/)| (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week4v2/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -140,6 +149,8 @@ Patrick Obando : [Happyness and Sadness](https://obandopat.github.io/CT411_Fall2
 Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESINTER/Assignment_Five_Joy/) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Five_Joy/sketch.js]
 
 Connor Hyman : [Smile More!](https://connor-hyman.github.io/readyforit/assignment5_connorhyman/)
+
+Melissa DeOliveira : [Expressive Eyes Revisit] (https://melissadeoliveira.github.io/designinteraction/hw_week_5/)| (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_5/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
