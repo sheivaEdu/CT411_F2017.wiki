@@ -33,6 +33,8 @@ Connor Hyman : [Self Portrait](https://connor-hyman.github.io/readyforit/assignm
 Melissa DeOliveira : [Self Portrait](https://melissadeoliveira.github.io/designinteraction/week1_selfportrait/)|
 [https://github.com/melissadeoliveira/designinteraction/blob/master/week1_selfportrait/sketch.js]
 
+Mike Pepper : [Self Portrait](https://pepperrzz.github.io/CT411/assignment01/) | [Code](https://github.com/pepperrzz/CT411/blob/master/assignment01/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -60,6 +62,8 @@ Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/Ass
 Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignment2_connorhyman/)
 
 Melissa DeOliveira : [Nested Loop] (https://melissadeoliveira.github.io/designinteraction/hw_week2/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week2/sketch.js)
+
+Mike Pepper : [Nested Loop](https://pepperrzz.github.io/CT411/week02_loop/) | [Code](https://github.com/pepperrzz/CT411/tree/master/week02_loop)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -90,6 +94,8 @@ Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/
 Connor Hyman : [Expressive Eyes](https://connor-hyman.github.io/readyforit/assignment3_connorhyman/)
 
 Melissa DeOliveira : [Expressive Eyes] (https://melissadeoliveira.github.io/designinteraction/hw_week_3/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_3/sketch.js)
+
+Mike Pepper : [Expressive Eyes](https://pepperrzz.github.io/CT411/week03_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week03_assignment/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
@@ -122,6 +128,8 @@ Connor Hyman : [Hover State](https://connor-hyman.github.io/readyforit/asignment
 
 Melissa DeOliveira : [Hover State] (https://melissadeoliveira.github.io/designinteraction/hw_week4v2/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week4v2/sketch.js)
 
+Mike Pepper : [Hover State](https://pepperrzz.github.io/CT411/week04_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week04_assignment/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html)
 
 
@@ -151,6 +159,8 @@ Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESI
 Connor Hyman : [Smile More!](https://connor-hyman.github.io/readyforit/assignment5_connorhyman/)
 
 Melissa DeOliveira : [Expressive Eyes Revisit] (https://melissadeoliveira.github.io/designinteraction/hw_week_5/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_5/sketch.js)
+
+Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week05_assignment/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html)
 
