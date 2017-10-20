@@ -35,7 +35,7 @@ Melissa DeOliveira : [Self Portrait](https://melissadeoliveira.github.io/designi
 
 Mike Pepper : [Self Portrait](https://pepperrzz.github.io/CT411/assignment01/) | [Code](https://github.com/pepperrzz/CT411/blob/master/assignment01/sketch.js)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
 ***
@@ -66,7 +66,7 @@ Melissa DeOliveira : [Nested Loop](https://melissadeoliveira.github.io/designint
 
 Mike Pepper : [Nested Loop](https://pepperrzz.github.io/CT411/week02_loop/) | [Code](https://github.com/pepperrzz/CT411/tree/master/week02_loop)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
 
@@ -99,7 +99,7 @@ Melissa DeOliveira : [Expressive Eyes](https://melissadeoliveira.github.io/desig
 
 Mike Pepper : [Expressive Eyes](https://pepperrzz.github.io/CT411/week03_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week03_assignment/sketch.js)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
 
@@ -132,7 +132,7 @@ Melissa DeOliveira : [Hover State](https://melissadeoliveira.github.io/designint
 
 Mike Pepper : [Hover State](https://pepperrzz.github.io/CT411/week04_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week04_assignment/sketch.js)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
 
@@ -164,7 +164,7 @@ Melissa DeOliveira : [Expressive Eyes Revisit](https://melissadeoliveira.github.
 
 Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week05_assignment/sketch.js)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
 
@@ -173,8 +173,8 @@ Your Name : [Homework Title Text](Yourlink.html)
 ***
 **Midterm Project: A Digital Sampler**
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
-Your Name : [Homework Title Text](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
