@@ -168,7 +168,7 @@ Your Name : [Homework Title Text](Yourlink.html)
 
 
 
-**Week five homework**
+**Midterm Project: A Digital Sampler**
 
 
 Your Name : [Homework Title Text](Yourlink.html)
