@@ -12,9 +12,9 @@ Sheiva Rezvani : [My Self Portrait](Yourlink.html) | [Code](Yourlink.html)
 
 Janice Chen : [The Snowman](https://janicechen19.github.io/CT411_F2017/homework_one/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_one)
 
-Nell Dobbs: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/wk1_%20homework)
+Nell Dobbs: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/wk1_%20homework)
 
-Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code] (https://justinegiardina.github.io/CT411_designandinteraction/homeworklesson1_selfportrait/works/wk1_homework/index.html)
+Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code](https://justinegiardina.github.io/CT411_designandinteraction/homeworklesson1_selfportrait/works/wk1_homework/index.html)
 
 Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js)
 
