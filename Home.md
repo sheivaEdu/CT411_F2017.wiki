@@ -112,7 +112,7 @@ Janice Chen : [Inside My Brain](https://janicechen19.github.io/CT411_F2017/homew
 
 Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
 
-Justine Giardina : [Bun -updated for assignment 5] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+Justine Giardina : [Bun, updated for assignment 5] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
