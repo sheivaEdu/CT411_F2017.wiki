@@ -70,6 +70,7 @@ Your Name : [Homework Title Text](Yourlink.html)
 
 
 
+
 **Week three homework**
 _Use conditionals, mousePressed(), states and/or booleans to create "expressive eyes"_
 
@@ -162,9 +163,7 @@ Melissa DeOliveira : [Expressive Eyes Revisit] (https://melissadeoliveira.github
 
 Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week05_assignment/sketch.js)
 
-Your Name : [Homework Title Text](Yourlink.html) 
- 
- 
+Your Name : [Homework Title Text](Yourlink.html)
 
 
 
