@@ -31,7 +31,7 @@ Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DE
 Connor Hyman : [Self Portrait](https://connor-hyman.github.io/readyforit/assignment1_connorhyman/)
 
 Melissa DeOliveira : [Self Portrait](https://melissadeoliveira.github.io/designinteraction/week1_selfportrait/)|
-[https://github.com/melissadeoliveira/designinteraction/blob/master/week1_selfportrait/sketch.js]
+[Code](https://github.com/melissadeoliveira/designinteraction/blob/master/week1_selfportrait/sketch.js)
 
 Mike Pepper : [Self Portrait](https://pepperrzz.github.io/CT411/assignment01/) | [Code](https://github.com/pepperrzz/CT411/blob/master/assignment01/sketch.js)
 
@@ -58,7 +58,7 @@ Ayala Tiefenbrunn : [Nested Pattern](https://swiftasadoe.github.io/design_intera
 
 Patrick Obando : [Nested Loop](https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
 
-Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js)
+Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js)
 
 Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignment2_connorhyman/)
 
@@ -112,7 +112,7 @@ Janice Chen : [Inside My Brain](https://janicechen19.github.io/CT411_F2017/homew
 
 Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
 
-Justine Giardina : [Bun (updated for assignment 5)](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+Justine Giardina : [Bun (updated for assignment 5)] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
@@ -156,7 +156,7 @@ Ayala Tiefenbrunn : [A Gift](https://swiftasadoe.github.io/design_interaction/ho
 
 Patrick Obando : [Happyness and Sadness](https://obandopat.github.io/CT411_Fall2017/week5_homework03/)
 
-Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESINTER/Assignment_Five_Joy/) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Five_Joy/sketch.js]
+Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESINTER/Assignment_Five_Joy/) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Five_Joy/sketch.js)
 
 Connor Hyman : [Smile More!](https://connor-hyman.github.io/readyforit/assignment5_connorhyman/)
 
