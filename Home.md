@@ -18,15 +18,15 @@ Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20ho
 
 Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js)
 
-Serena Ho : [Self Portrait]( https://sph2116.github.io/CT411_F17_classwork/hw1_self_portrait)
+Serena Ho : [Self Portrait](https://sph2116.github.io/CT411_F17_classwork/hw1_self_portrait)
 
 Chris Troiano: [Self Portrait](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week1_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week1_HW/sketch.js)
 
-Ayala Tiefenbrunn: [Self Portrait] (https://swiftasadoe.github.io/design_interaction/homeworkone_tiefenbrunn/index.html)
+Ayala Tiefenbrunn: [Self Portrait](https://swiftasadoe.github.io/design_interaction/homeworkone_tiefenbrunn/index.html)
 
-Patrick Obando : [Self Portrait] (https://obandopat.github.io/CT411_Fall2017/week1_inclass/)
+Patrick Obando : [Self Portrait](https://obandopat.github.io/CT411_Fall2017/week1_inclass/)
 
-Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DESINTERWK1/)| [https://github.com/dleemo/CT411_DESINTER/blob/master/DESINTERWK1/sketch.js]
+Dadryann Lee-Morris : [Self Portrait](https://dleemo.github.io/CT411_DESINTER/DESINTERWK1/)| [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/DESINTERWK1/sketch.js)
 
 Connor Hyman : [Self Portrait](https://connor-hyman.github.io/readyforit/assignment1_connorhyman/)
 
@@ -44,25 +44,25 @@ _Create a pattern of your own design using a nested loop:_
 
 Janice Chen : [Pattern w. Loops](https://janicechen19.github.io/CT411_F2017/homework_two/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_two)
 
-Nell Dobbs : [Orange Pattern](https://nelldobbs.github.io/HOMEWORK/codinghw_week3/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/codinghw_week3)
+Nell Dobbs : [Orange Pattern](https://nelldobbs.github.io/HOMEWORK/codinghw_week3/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/codinghw_week3)
 
-Justine Giardina : [Nested Pattern] (https://justinegiardina.github.io/CT411_designandinteraction/ct411_week2homework/works/week2_inclass_02/index.html)
+Justine Giardina : [Nested Pattern](https://justinegiardina.github.io/CT411_designandinteraction/ct411_week2homework/works/week2_inclass_02/index.html)
 
 Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js)
 
-Serena Ho : [Nested pattern]( https://sph2116.github.io/CT411_F17_classwork/homework2)
+Serena Ho : [Nested pattern](https://sph2116.github.io/CT411_F17_classwork/homework2)
 
 Chris Troiano: [Nested pattern](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week2_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week2_HW/sketch.js)
 
 Ayala Tiefenbrunn : [Nested Pattern](https://swiftasadoe.github.io/design_interaction/homeworktwo_tiefenbrunn/index.html)
 
-Patrick Obando : [Nested Loop] (https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
+Patrick Obando : [Nested Loop](https://obandopat.github.io/CT411_Fall2017/week2_inclass03/)
 
-Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js]
+Dadryann Lee-Morris : [Grid Pattern](https://dleemo.github.io/CT411_DESINTER/AssignmentTwo_GridPattern)| [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentTwo_GridPattern/sketch.js)
 
 Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignment2_connorhyman/)
 
-Melissa DeOliveira : [Nested Loop] (https://melissadeoliveira.github.io/designinteraction/hw_week2/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week2/sketch.js)
+Melissa DeOliveira : [Nested Loop](https://melissadeoliveira.github.io/designinteraction/hw_week2/) |  [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week2/sketch.js)
 
 Mike Pepper : [Nested Loop](https://pepperrzz.github.io/CT411/week02_loop/) | [Code](https://github.com/pepperrzz/CT411/tree/master/week02_loop)
 
@@ -77,25 +77,25 @@ _Use conditionals, mousePressed(), states and/or booleans to create "expressive 
 
 Janice Chen : [Expressive Eyes](https://janicechen19.github.io/CT411_F2017/homework_three/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_three)
 
-Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/eyescode) 
+Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/eyescode) 
 
-Justine Giardina : [Expressive Eyes] (https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
+Justine Giardina : [Expressive Eyes](https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
 
 Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js)
 
-Serena Ho : [Expressive Eyes]( https://sph2116.github.io/CT411_F17_classwork/homework3)
+Serena Ho : [Expressive Eyes](https://sph2116.github.io/CT411_F17_classwork/homework3)
 
 Chris Troiano: [Expressive Eyes](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week3_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week3_HW/sketch.js)
 
 Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 
-Patrick Obando : [Eyes] (https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
+Patrick Obando : [Eyes](https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
 
-Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/Expressive_Eyes) | [https://github.com/dleemo/CT411_DESINTER/blob/master/Expressive_Eyes/sketch.js]
+Dadryann Lee-Morris : [Expressive Eyes](https://dleemo.github.io/CT411_DESINTER/Expressive_Eyes) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Expressive_Eyes/sketch.js)
 
 Connor Hyman : [Expressive Eyes](https://connor-hyman.github.io/readyforit/assignment3_connorhyman/)
 
-Melissa DeOliveira : [Expressive Eyes] (https://melissadeoliveira.github.io/designinteraction/hw_week_3/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_3/sketch.js)
+Melissa DeOliveira : [Expressive Eyes](https://melissadeoliveira.github.io/designinteraction/hw_week_3/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_3/sketch.js)
 
 Mike Pepper : [Expressive Eyes](https://pepperrzz.github.io/CT411/week03_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week03_assignment/sketch.js)
 
@@ -110,13 +110,13 @@ _Use images, fonts, and/or the dist() function to represent or evoke a change in
 
 Janice Chen : [Inside My Brain](https://janicechen19.github.io/CT411_F2017/homework_four/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_four)
 
-Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
+Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
 
-Justine Giardina : [Bun (updated for assignment 5)] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+Justine Giardina : [Bun (updated for assignment 5)](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
-Serena Ho : [Mona Lisa]( https://sph2116.github.io/CT411_F17_classwork/homework4)
+Serena Ho : [Mona Lisa](https://sph2116.github.io/CT411_F17_classwork/homework4)
 
 Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week4_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week4_HW/sketch.js)
 
@@ -124,11 +124,11 @@ Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
 
 Patrick Obando : [Closeness](https://obandopat.github.io/CT411_Fall2017/week4_homework01/)
 
-Dadryann Lee-Morris: [Emotional State](https://dleemo.github.io/CT411_DESINTER/AssignmentFour_Emotional State/empty-example) | [https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentFour_Emotional%20State/empty-example/sketch.js]
+Dadryann Lee-Morris: [Emotional State](https://dleemo.github.io/CT411_DESINTER/AssignmentFour_Emotional State/empty-example) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/AssignmentFour_Emotional%20State/empty-example/sketch.js)
 
 Connor Hyman : [Hover State](https://connor-hyman.github.io/readyforit/asignment4_connorhyman/)
 
-Melissa DeOliveira : [Hover State] (https://melissadeoliveira.github.io/designinteraction/hw_week4v2/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week4v2/sketch.js)
+Melissa DeOliveira : [Hover State](https://melissadeoliveira.github.io/designinteraction/hw_week4v2/) |  [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week4v2/sketch.js)
 
 Mike Pepper : [Hover State](https://pepperrzz.github.io/CT411/week04_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week04_assignment/sketch.js)
 
@@ -142,13 +142,13 @@ _Use clicking or hovering within a rectangle, the bouncing ball, and/or advanced
 
 Janice Chen : [Catch Me Game](https://janicechen19.github.io/CT411_F2017/homework_five/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_five)
 
-Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/hoversquarehw)
+Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/hoversquarehw)
 
 Justine Giardina : [Bunv2] (https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
 
-Serena Ho : [Mona Lisa with button]( https://sph2116.github.io/CT411_F17_classwork/homework5)
+Serena Ho : [Mona Lisa with button](https://sph2116.github.io/CT411_F17_classwork/homework5)
 
 Chris Troiano: [DVD](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week5_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week5_HW/sketch.js)
 
@@ -160,7 +160,7 @@ Dadryann Lee-Morris : [Head in Clouds Hover](https://dleemo.github.io/CT411_DESI
 
 Connor Hyman : [Smile More!](https://connor-hyman.github.io/readyforit/assignment5_connorhyman/)
 
-Melissa DeOliveira : [Expressive Eyes Revisit] (https://melissadeoliveira.github.io/designinteraction/hw_week_5/)|  (https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_5/sketch.js)
+Melissa DeOliveira : [Expressive Eyes Revisit](https://melissadeoliveira.github.io/designinteraction/hw_week_5/)| [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week_5/sketch.js)
 
 Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week05_assignment/sketch.js)
 
