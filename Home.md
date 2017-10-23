@@ -181,6 +181,6 @@ Melissa DeOliveira : [Adlib Mixer](https://melissadeoliveira.github.io/designint
 
 Patrick Obando : [Band Practice](https://obandopat.github.io/CT411_Fall2017/week7_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week7_homework01/sketch.js)
 
-Connor Hyman : [SHRED!] (https://connor-hyman.github.io/readyforit/midterm_connorhyman) | [Code] (https://github.com/connor-hyman/readyforit/tree/master/midterm_connorhyman)
+Connor Hyman : [SHRED!](https://connor-hyman.github.io/readyforit/midterm_connorhyman) | [Code](https://github.com/connor-hyman/readyforit/tree/master/midterm_connorhyman)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
