@@ -175,7 +175,7 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 Janice Chen : [Midterm](https://janicechen19.github.io/CT411_F2017/midterm/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/midterm)
 
-Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+Ayala Tiefenbrunn : [Welcome to the Zoo](https://swiftasadoe.github.io/design_interaction/MIDTERM/MIDTERM/index.html) | [Code](https://swiftasadoe.github.io/design_interaction/MIDTERM/MIDTERM)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
