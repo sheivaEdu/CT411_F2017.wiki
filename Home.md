@@ -177,6 +177,8 @@ Janice Chen : [Midterm](https://janicechen19.github.io/CT411_F2017/midterm/) | [
 
 Ayala Tiefenbrunn : [Welcome to the Zoo](https://swiftasadoe.github.io/design_interaction/MIDTERM/MIDTERM/index.html) | [Code](https://swiftasadoe.github.io/design_interaction/MIDTERM/MIDTERM)
 
+Melissa DeOliveira : [Adlib Mixer](https://melissadeoliveira.github.io/designinteraction/midterm/) | [Code](https://github.com/melissadeoliveira/designinteraction/tree/master/midterm)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
