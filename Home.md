@@ -185,6 +185,6 @@ Connor Hyman : [SHRED!](https://connor-hyman.github.io/readyforit/midterm_connor
 
 Chris Troiano: [UFO](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week8_Soundboard/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week8_Soundboard/sketch.js)
 
-Julian Acevedo: [Midterm] (https://julianacevedo.github.io/CT411-F2017/Acevedo_Midterm01/) | [Code] ()
+Julian Acevedo: [Midterm](https://julianacevedo.github.io/CT411-F2017/Acevedo_Midterm01/) | [Code]()
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
