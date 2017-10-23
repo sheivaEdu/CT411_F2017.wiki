@@ -183,4 +183,6 @@ Patrick Obando : [Band Practice](https://obandopat.github.io/CT411_Fall2017/week
 
 Connor Hyman : [SHRED!](https://connor-hyman.github.io/readyforit/midterm_connorhyman) | [Code](https://github.com/connor-hyman/readyforit/tree/master/midterm_connorhyman)
 
+Chris Troiano: [UFO](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week8_Soundboard/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week8_Soundboard/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
