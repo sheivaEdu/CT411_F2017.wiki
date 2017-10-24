@@ -189,6 +189,6 @@ Julian Acevedo: [Midterm](https://julianacevedo.github.io/CT411-F2017/Acevedo_Mi
 
 Dadryann Lee-Morris : [Midterm](https://dleemo.github.io/CT411_DESINTER/Babies_Midterm) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Babies_Midterm/sketch.js)
 
-Justine Giardina : [Midterm] (https://justinegiardina.github.io/CT411_designandinteraction/midterm/index.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/midterm/sketch.js)
+Justine Giardina : [Midterm](https://justinegiardina.github.io/CT411_designandinteraction/midterm/index.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/midterm/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
