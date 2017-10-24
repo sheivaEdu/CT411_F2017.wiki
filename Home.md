@@ -187,4 +187,6 @@ Chris Troiano: [UFO](https://christopher-troiano.github.io/CT411_F2017_p5/Troian
 
 Julian Acevedo: [Midterm](https://julianacevedo.github.io/CT411-F2017/Acevedo_Midterm01/) | [Code]()
 
+Dadryann Lee-Morris : [Midterm](https://dleemo.github.io/CT411_DESINTER/Babies_Midterm) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Babies_Midterm/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
