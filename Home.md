@@ -191,4 +191,7 @@ Dadryann Lee-Morris : [Midterm](https://dleemo.github.io/CT411_DESINTER/Babies_M
 
 Justine Giardina : [Midterm](https://justinegiardina.github.io/CT411_designandinteraction/midterm/index.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/midterm/sketch.js)
 
+Mike Pepper: [Midterm](https://pepperrzz.github.io/CT411/week08_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week08_assignment/sketch.js)
+
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
