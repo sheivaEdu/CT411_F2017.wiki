@@ -16,7 +16,7 @@ Nell Dobbs: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework
 
 Justine Giardina: [Self Portrait](https://nelldobbs.github.io/HOMEWORK/wk1_%20homework/) | [Code](https://justinegiardina.github.io/CT411_designandinteraction/homeworklesson1_selfportrait/works/wk1_homework/index.html)
 
-Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js) | [Code] (https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js)
+Rielly Dunn : [Self Portrait](https://github.com/riellydunn/CT411/blob/master/wk1_assignment/sketch.js) 
 
 Serena Ho : [Self Portrait](https://sph2116.github.io/CT411_F17_classwork/hw1_self_portrait)
 
