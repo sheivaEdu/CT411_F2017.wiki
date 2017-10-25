@@ -75,6 +75,10 @@ Mike Pepper : [Nested Loop](https://pepperrzz.github.io/CT411/week02_loop/) | [C
 
 Michelle Dines : [Nested Loop](https://mdines.github.io/CT411_F2017/Pattern/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Pattern)
 
+
+Carlos Taylor : [Nested Loop](https://loscar777.github.io/school-daze/homework2/) | [Code](https://github.com/loscar777/school-daze/blob/master/homework2/sketch.js)
+
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
