@@ -38,6 +38,9 @@ Mike Pepper : [Self Portrait](https://pepperrzz.github.io/CT411/assignment01/) |
 
 Michelle Dines : [Self Portrait](https://mdines.github.io/CT411_F2017/wk1_selfportrait/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/wk1_selfportrait)
 
+Carlos Taylor : [Self Portrait](https://loscar777.github.io/school-daze/New%20self%20portrait/) | [Code](https://github.com/loscar777/school-daze/blob/master/New%20self%20portrait/self.js)
+
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
