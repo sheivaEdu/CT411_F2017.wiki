@@ -193,5 +193,6 @@ Justine Giardina : [Midterm](https://justinegiardina.github.io/CT411_designandin
 
 Mike Pepper: [Midterm](https://pepperrzz.github.io/CT411/week08_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week08_assignment/sketch.js)
 
+Rielly Dunn : [Midterm](https://riellydunn.github.io/CT411/Midterm/) | [Code](https://github.com/riellydunn/CT411/blob/master/Midterm/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
