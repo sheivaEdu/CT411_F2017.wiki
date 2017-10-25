@@ -120,7 +120,7 @@ Janice Chen : [Inside My Brain](https://janicechen19.github.io/CT411_F2017/homew
 
 Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/wk5hw)
 
-Justine Giardina : [Bun, updated for assignment 5] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+Justine Giardina : [Bun] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
 Rielly Dunn : [Text Upload](https://riellydunn.github.io/CT411/wk4_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
@@ -154,7 +154,7 @@ Janice Chen : [Catch Me Game](https://janicechen19.github.io/CT411_F2017/homewor
 
 Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/hoversquarehw)
 
-Justine Giardina : [Bunv2](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
+Justine Giardina : [Bunv2](https://justinegiardina.github.io/CT411_designandinteraction/week_4/index.html)
 
 Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk5_popcorn/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
 
