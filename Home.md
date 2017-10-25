@@ -35,6 +35,8 @@ Melissa DeOliveira : [Self Portrait](https://melissadeoliveira.github.io/designi
 
 Mike Pepper : [Self Portrait](https://pepperrzz.github.io/CT411/assignment01/) | [Code](https://github.com/pepperrzz/CT411/blob/master/assignment01/sketch.js)
 
+Michelle Dines : [Self Portrait](https://mdines.github.io/CT411_F2017/wk1_selfportrait/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/wk1_selfportrait)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -65,6 +67,8 @@ Connor Hyman : [Loop Pattern](https://connor-hyman.github.io/readyforit/assignme
 Melissa DeOliveira : [Nested Loop](https://melissadeoliveira.github.io/designinteraction/hw_week2/) |  [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week2/sketch.js)
 
 Mike Pepper : [Nested Loop](https://pepperrzz.github.io/CT411/week02_loop/) | [Code](https://github.com/pepperrzz/CT411/tree/master/week02_loop)
+
+Michelle Dines : [Nested Loop](https://mdines.github.io/CT411_F2017/Pattern/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Pattern)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
@@ -99,6 +103,8 @@ Melissa DeOliveira : [Expressive Eyes](https://melissadeoliveira.github.io/desig
 
 Mike Pepper : [Expressive Eyes](https://pepperrzz.github.io/CT411/week03_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week03_assignment/sketch.js)
 
+Michelle Dines : [Expressive Eyes](https://mdines.github.io/CT411_F2017/ExpressiveEyes/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/ExpressiveEyes)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -132,6 +138,8 @@ Melissa DeOliveira : [Hover State](https://melissadeoliveira.github.io/designint
 
 Mike Pepper : [Hover State](https://pepperrzz.github.io/CT411/week04_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week04_assignment/sketch.js)
 
+Michelle Dines : [Hover State](https://mdines.github.io/CT411_F2017/ClickButton/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/ClickButton)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -164,6 +172,8 @@ Melissa DeOliveira : [Expressive Eyes Revisit](https://melissadeoliveira.github.
 
 Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week05_assignment/sketch.js)
 
+Michelle Dines : [Bounce](https://mdines.github.io/CT411_F2017/Bounce/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Bounce)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -194,5 +204,7 @@ Justine Giardina : [Midterm](https://justinegiardina.github.io/CT411_designandin
 Mike Pepper: [Midterm](https://pepperrzz.github.io/CT411/week08_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week08_assignment/sketch.js)
 
 Rielly Dunn : [Midterm](https://riellydunn.github.io/CT411/Midterm/) | [Code](https://github.com/riellydunn/CT411/blob/master/Midterm/sketch.js)
+
+Michelle Dines : [Midterm](https://mdines.github.io/CT411_F2017/Midterm/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Midterm)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
