@@ -50,7 +50,7 @@ Nell Dobbs : [Orange Pattern](https://nelldobbs.github.io/HOMEWORK/codinghw_week
 
 Justine Giardina : [Nested Pattern](https://justinegiardina.github.io/CT411_designandinteraction/ct411_week2homework/works/week2_inclass_02/index.html)
 
-Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js)
+Rielly Dunn : [Nested Pattern](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js) | [Code](https://github.com/riellydunn/CT411/blob/master/wk2_assignment/sketch.js)
 
 Serena Ho : [Nested pattern](https://sph2116.github.io/CT411_F17_classwork/homework2)
 
@@ -85,7 +85,7 @@ Nell Dobbs : [Purple Eyes](https://nelldobbs.github.io/HOMEWORK/eyescode/) | [Co
 
 Justine Giardina : [Expressive Eyes](https://justinegiardina.github.io/CT411_designandinteraction/expressiveeyes/index.html)
 
-Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js)
+Rielly Dunn : [Expressive Eyes](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js) | [Code](https://github.com/riellydunn/CT411/blob/master/wk3_assignment/sketch.js)
 
 Serena Ho : [Expressive Eyes](https://sph2116.github.io/CT411_F17_classwork/homework3)
 
@@ -120,7 +120,7 @@ Nell Dobbs : [Burger](https://nelldobbs.github.io/HOMEWORK/wk5hw/) | [Code](http
 
 Justine Giardina : [Bun, updated for assignment 5] | [Code](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
-Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
+Rielly Dunn : [Text Upload](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js) | [Code](https://github.com/riellydunn/CT411/blob/master/wk4_assignment/sketch.js)
 
 Serena Ho : [Mona Lisa](https://sph2116.github.io/CT411_F17_classwork/homework4)
 
@@ -154,7 +154,7 @@ Nell Dobbs : [Flower Box](https://nelldobbs.github.io/HOMEWORK/hoversquarehw/) |
 
 Justine Giardina : [Bunv2](https://justinegiardina.github.io/CT411_designandinteraction/week4homework/index.html)
 
-Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
+Rielly Dunn : [Popcorn](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js) | [Code](https://github.com/riellydunn/CT411/blob/master/wk5_popcorn/sketch.js)
 
 Serena Ho : [Mona Lisa with button](https://sph2116.github.io/CT411_F17_classwork/homework5)
 
