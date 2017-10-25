@@ -209,7 +209,7 @@ Rielly Dunn : [Midterm](https://riellydunn.github.io/CT411/Midterm/) | [Code](ht
 
 Michelle Dines : [Midterm](https://mdines.github.io/CT411_F2017/Midterm/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Midterm)
 
-Carlos Taylor: [Midterm](https://loscar777.github.io/school-daze/midtermProject/)| [Code]
-(https://github.com/loscar777/school-daze/tree/master/midtermProject)
+Carlos Taylor: [Midterm](https://loscar777.github.io/school-daze/midtermProject/)| [(https://github.com/loscar777/school-daze/tree/master/midtermProject)]
+
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
