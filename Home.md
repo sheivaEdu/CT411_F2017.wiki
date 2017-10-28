@@ -188,6 +188,8 @@ Mike Pepper : [Rect Hover](https://pepperrzz.github.io/CT411/week05_assignment/)
 
 Michelle Dines : [Bounce](https://mdines.github.io/CT411_F2017/Bounce/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/Bounce)
 
+Carlos Taylor : [Bouncing Eye](https://loscar777.github.io/school-daze/bouncing_eye/) | [Code](https://github.com/loscar777/school-daze/tree/master/bouncing_eye)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
