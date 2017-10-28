@@ -152,6 +152,8 @@ Mike Pepper : [Hover State](https://pepperrzz.github.io/CT411/week04_assignment/
 
 Michelle Dines : [Hover State](https://mdines.github.io/CT411_F2017/ClickButton/) | [Code](https://github.com/mdines/CT411_F2017/tree/master/ClickButton)
 
+Carlos Taylor: [Hover State](https://loscar777.github.io/school-daze/Homework%204/) | [Code](https://github.com/loscar777/school-daze/blob/master/Homework%204/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
