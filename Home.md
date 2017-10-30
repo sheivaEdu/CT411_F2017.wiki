@@ -100,7 +100,7 @@ Serena Ho : [Expressive Eyes](https://sph2116.github.io/CT411_F17_classwork/home
 
 Chris Troiano: [Expressive Eyes](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week3_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week3_HW/sketch.js)
 
-Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
+Ayala Tiefenbrunn : [Expressive Eyes](https://swiftasadoe.github.io/design_interaction/homeworkthree_tiefenbrunn/index.html)
 
 Patrick Obando : [Eyes](https://obandopat.github.io/CT411_Fall2017/week3_homework01/)
 
@@ -138,7 +138,7 @@ Serena Ho : [Mona Lisa](https://sph2116.github.io/CT411_F17_classwork/homework4)
 
 Chris Troiano: [Ice cream](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week4_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week4_HW/sketch.js)
 
-Ayala Tiefenbrunn : [Homework Title Text](Yourlink.html)
+Ayala Tiefenbrunn : [Farm Puns](https://swiftasadoe.github.io/design_interaction/homeworkfour_tiefenbrunn/index.html)
 
 Patrick Obando : [Closeness](https://obandopat.github.io/CT411_Fall2017/week4_homework01/)
 
