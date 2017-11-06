@@ -241,7 +241,7 @@ Janice Chen : [Tea Cups!](https://janicechen19.github.io/CT411_F2017/homework_se
 
 Melissa DeOliveira : [Lemon](https://melissadeoliveira.github.io/designinteraction/hw_week9_rotation/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week9_rotation/sketch.js)
 
-Your Name : [Snowfall](https://obandopat.github.io/CT411_Fall2017/week9_homework01/) | [Snowfall.2](https://obandopat.github.io/CT411_Fall2017/week9_homework02/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week9_homework01/sketch.js)
+Patrick Obando : [Snowfall](https://obandopat.github.io/CT411_Fall2017/week9_homework01/) | [Snowfall.2](https://obandopat.github.io/CT411_Fall2017/week9_homework02/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week9_homework01/sketch.js)
 
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
