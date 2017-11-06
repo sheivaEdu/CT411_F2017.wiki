@@ -237,6 +237,9 @@ Connor Hyman : [Don't Stare](https://connor-hyman.github.io/readyforit/assignmen
  ) | [Code]( https://github.com/connor-hyman/readyforit/blob/master/assignment8_connorhyman/sketch.js
  )
 
+
+Justine Giardina : [Hamtoro Time](https://justinegiardina.github.io/CT411_designandinteraction/week7_03/index) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/week7_03/sketch.js)
+
 Janice Chen : [Tea Cups!](https://janicechen19.github.io/CT411_F2017/homework_seven/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_seven)
 
 Melissa DeOliveira : [Lemon](https://melissadeoliveira.github.io/designinteraction/hw_week9_rotation/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week9_rotation/sketch.js)
