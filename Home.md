@@ -239,4 +239,6 @@ Connor Hyman : [Don't Stare](https://connor-hyman.github.io/readyforit/assignmen
 
 Janice Chen : [Tea Cups!](https://janicechen19.github.io/CT411_F2017/homework_seven/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_seven)
 
+Melissa DeOliveira : [Lemon](https://melissadeoliveira.github.io/designinteraction/hw_week9_rotation/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week9_rotation/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
