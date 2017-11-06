@@ -233,4 +233,8 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 Ayala Tiefenbrunn : [Time Moves On](https://swiftasadoe.github.io/design_interaction/homework9_tiefenbrunn/index.html) | [Code](https://github.com/swiftasadoe/design_interaction/homework9_tiefenbrunn/sketch.js)
 
+Connor Hyman : [Don't Stare](https://connor-hyman.github.io/readyforit/assignment8_connorhyman/ 
+ ) | [Code]( https://github.com/connor-hyman/readyforit/blob/master/assignment8_connorhyman/sketch.js
+ )
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
