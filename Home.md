@@ -246,5 +246,6 @@ Melissa DeOliveira : [Lemon](https://melissadeoliveira.github.io/designinteracti
 
 Patrick Obando : [Snowfall](https://obandopat.github.io/CT411_Fall2017/week9_homework01/) | [Snowfall.2](https://obandopat.github.io/CT411_Fall2017/week9_homework02/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week9_homework01/sketch.js)
 
+Mike Pepper : [Ball is Life](https://pepperrzz.github.io/CT411/week09_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week09_assignment/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
