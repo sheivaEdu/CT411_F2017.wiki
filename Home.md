@@ -237,4 +237,6 @@ Connor Hyman : [Don't Stare](https://connor-hyman.github.io/readyforit/assignmen
  ) | [Code]( https://github.com/connor-hyman/readyforit/blob/master/assignment8_connorhyman/sketch.js
  )
 
+Janice Chen : [Tea Cups!](https://janicechen19.github.io/CT411_F2017/homework_seven/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_seven)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
