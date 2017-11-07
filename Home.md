@@ -250,4 +250,6 @@ Mike Pepper : [Ball is Life](https://pepperrzz.github.io/CT411/week09_assignment
 
 Dadryann Lee-Morris : [Cupid's Chokehold](https://dleemo.github.io/CT411_DESINTER/startagain/) | [https://github.com/dleemo/CT411_DESINTER/blob/master/startagain/sketch.js]
 
+Julian Acevedo : [Pinecone Rotation](https://julianacevedo.github.io/CT411-F2017/Assignment_7/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment_7/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
