@@ -262,4 +262,6 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 Ayala Tiefenbrunn : [Kailedescope](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/index.html 
  ) | [Code](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/sketch.js)
 
+Janice Chen : [Cuteness Overload](https://janicechen19.github.io/CT411_F2017/homework_eight/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_eight)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
