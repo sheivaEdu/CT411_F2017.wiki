@@ -268,4 +268,7 @@ Connor Hyman : [Smile More 2.0](https://connor-hyman.github.io/readyforit/assign
 
 Patrick Obando : [Red and Blue](https://obandopat.github.io/CT411_Fall2017/week10_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week10_homework01/index.html) | [Personal Stuff](https://obandopat.github.io/CT411_Fall2017/personal_01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/personal_01/sketch.js)
 
+Melissa DeOliveira : [Flashing Lights](https://melissadeoliveira.github.io/designinteraction/hw_week10/
+ ) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week10/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
