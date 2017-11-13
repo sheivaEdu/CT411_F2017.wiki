@@ -264,4 +264,6 @@ Ayala Tiefenbrunn : [Kailedescope](https://swiftasadoe.github.io/design_interact
 
 Janice Chen : [Cuteness Overload](https://janicechen19.github.io/CT411_F2017/homework_eight/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/homework_eight)
 
+Connor Hyman : [Smile More 2.0](https://connor-hyman.github.io/readyforit/assignment9_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_connorhyman/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
