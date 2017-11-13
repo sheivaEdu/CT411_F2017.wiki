@@ -266,4 +266,6 @@ Janice Chen : [Cuteness Overload](https://janicechen19.github.io/CT411_F2017/hom
 
 Connor Hyman : [Smile More 2.0](https://connor-hyman.github.io/readyforit/assignment9_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_connorhyman/sketch.js)
 
-Your Name : [Red and Blue](https://obandopat.github.io/CT411_Fall2017/week10_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week10_homework01/index.html) | [Personal Stuff](https://obandopat.github.io/CT411_Fall2017/personal_01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/personal_01/sketch.js)
+Patrick Obando : [Red and Blue](https://obandopat.github.io/CT411_Fall2017/week10_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week10_homework01/index.html) | [Personal Stuff](https://obandopat.github.io/CT411_Fall2017/personal_01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/personal_01/sketch.js)
+
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
