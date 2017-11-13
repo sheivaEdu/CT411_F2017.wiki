@@ -259,7 +259,7 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 ***
 **Week 10 homework**
 
-Your Name : [Kailedescope](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/index.html 
+Ayala Tiefenbrunn : [Kailedescope](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/index.html 
  ) | [Code](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
