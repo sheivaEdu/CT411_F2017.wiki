@@ -255,3 +255,11 @@ Julian Acevedo : [Pinecone Rotation](https://julianacevedo.github.io/CT411-F2017
 Carlos Taylor : [Eye Roll](https://loscar777.github.io/school-daze/homework%207/) | [Code](https://github.com/loscar777/school-daze/blob/master/homework%207/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+
+***
+**Week 10 homework**
+
+Your Name : [Kailedescope](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/index.html 
+ ) | [Code](https://swiftasadoe.github.io/design_interaction/kailedescope_homeworktiefenbrunn/sketch.js)
+
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
