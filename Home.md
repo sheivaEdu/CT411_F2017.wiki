@@ -271,4 +271,6 @@ Patrick Obando : [Red and Blue](https://obandopat.github.io/CT411_Fall2017/week1
 Melissa DeOliveira : [Flashing Lights](https://melissadeoliveira.github.io/designinteraction/hw_week10/
  ) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week10/sketch.js)
 
+Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portrait copy) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Self_portrait%20copy/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
