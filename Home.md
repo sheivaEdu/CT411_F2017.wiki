@@ -273,4 +273,6 @@ Melissa DeOliveira : [Flashing Lights](https://melissadeoliveira.github.io/desig
 
 Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portrait copy) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Self_portrait%20copy/sketch.js)
 
+Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk10_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk10_assignment/index.html)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
