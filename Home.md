@@ -254,6 +254,8 @@ Julian Acevedo : [Pinecone Rotation](https://julianacevedo.github.io/CT411-F2017
 
 Carlos Taylor : [Eye Roll](https://loscar777.github.io/school-daze/homework%207/) | [Code](https://github.com/loscar777/school-daze/blob/master/homework%207/sketch.js)
 
+Rielly Dunn : [Thanksgiving](https://riellydunn.github.io/CT411/wk9_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk9_assignment/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
