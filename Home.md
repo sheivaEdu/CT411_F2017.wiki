@@ -281,7 +281,8 @@ Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portr
 
 Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk10_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk10_assignment/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)\
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -290,5 +291,7 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 Justine Giardina : [Pokemon According to my Dad](https://justinegiardina.github.io/CT411_designandinteraction/week11/.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/week11/sketch.js.html)
 
 Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignment9_real_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_real_connorhyman/sketch.js)
+
+Nell Dobbs : [Orb](https://nelldobbs.github.io/HOMEWORK/week11/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/week11)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
