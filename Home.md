@@ -278,3 +278,10 @@ Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portr
 Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk10_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk10_assignment/index.html)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+
+***
+**Week 11 homework**
+
+Justine Giardina : [Pokemon According to my Dad](https://justinegiardina.github.io/CT411_designandinteraction/week11/.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/week11/sketch.js.html)
+
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
