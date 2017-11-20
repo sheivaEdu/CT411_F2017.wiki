@@ -226,6 +226,8 @@ Michelle Dines : [Midterm](https://mdines.github.io/CT411_F2017/Midterm/) | [Cod
 Carlos Taylor: [Midterm](https://loscar777.github.io/school-daze/midtermProject/)| [Code](https://github.com/loscar777/school-daze/tree/master/midtermProject)
 
 
+Nell Dobbs : [Midterm](https://nelldobbs.github.io/HOMEWORK/halloweencode/) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/halloweencode)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -256,6 +258,8 @@ Carlos Taylor : [Eye Roll](https://loscar777.github.io/school-daze/homework%207/
 
 Rielly Dunn : [Thanksgiving](https://riellydunn.github.io/CT411/wk9_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk9_assignment/sketch.js)
 
+Nell Dobbs : [Man and Sandwich](https://nelldobbs.github.io/HOMEWORK/revolve/) | [Code](ps://github.com/nelldobbs/HOMEWORK/tree/master/revolve)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -277,8 +281,7 @@ Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portr
 
 Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk10_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk10_assignment/index.html)
 
-Mike Pepper : [Ball is Life](https://pepperrzz.github.io/CT411/week10_assignment/) | [Code](https://github.com/pepperrzz/CT411/blob/master/week10_assignment/sketch.js)
-
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -287,9 +290,5 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 Justine Giardina : [Pokemon According to my Dad](https://justinegiardina.github.io/CT411_designandinteraction/week11/.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/week11/sketch.js.html)
 
 Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignment9_real_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_real_connorhyman/sketch.js)
-
-Patrick Obando : [What's Today's Special?](https://obandopat.github.io/CT411_Fall2017/week11_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week11_homework01/sketch.js)
-
-Dadryann Lee-Morris : [Emoji](https://dleemo.github.io/CT411_DESINTER/Assignment_Eleven_Arrays) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Eleven_Arrays/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
