@@ -297,6 +297,6 @@ Nell Dobbs : [Orb](https://nelldobbs.github.io/HOMEWORK/week11/) | [Code](https:
 
 Melissa DeOliveira : [The Sun and her Flowers](https://melissadeoliveira.github.io/designinteraction/hw_week11/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week11/sketch.js)
 
-Your Name : [fajsdiofjasld](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/index.html ) | [Code](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/sketch.js)
+Ayala Tiefenbrunn : [fajsdiofjasld](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/index.html ) | [Code](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
