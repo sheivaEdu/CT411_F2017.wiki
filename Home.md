@@ -295,6 +295,6 @@ Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignmen
 Nell Dobbs : [Orb](https://nelldobbs.github.io/HOMEWORK/week11/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/week11)
 
 
-Your Name : [The Sun and her Flowers](https://melissadeoliveira.github.io/designinteraction/hw_week11/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week11/sketch.js)
+Melissa DeOliveira : [The Sun and her Flowers](https://melissadeoliveira.github.io/designinteraction/hw_week11/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week11/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
