@@ -284,8 +284,6 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 Justine Giardina : [Pokemon According to my Dad](https://justinegiardina.github.io/CT411_designandinteraction/week11/.html) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/week11/sketch.js.html)
 
-Your Name : [Kirby Color](https://connor-hyman.github.io/readyforit/assignment9_real_connorhyman/
- 
- ) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_real_connorhyman/sketch.js)
+Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignment9_real_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_real_connorhyman/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
