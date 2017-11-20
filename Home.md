@@ -288,4 +288,6 @@ Justine Giardina : [Pokemon According to my Dad](https://justinegiardina.github.
 
 Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignment9_real_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/assignment9_real_connorhyman/sketch.js)
 
+Patrick Obando : [What's Today's Special?](https://obandopat.github.io/CT411_Fall2017/week11_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week11_homework01/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
