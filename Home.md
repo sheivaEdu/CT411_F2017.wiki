@@ -290,4 +290,6 @@ Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignmen
 
 Patrick Obando : [What's Today's Special?](https://obandopat.github.io/CT411_Fall2017/week11_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week11_homework01/sketch.js)
 
+Dadryann Lee-Morris : [Emoji](https://dleemo.github.io/CT411_DESINTER/Assignment_Eleven_Arrays) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_Eleven_Arrays/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
