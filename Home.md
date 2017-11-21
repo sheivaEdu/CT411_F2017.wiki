@@ -294,9 +294,10 @@ Connor Hyman : [Kirby Color](https://connor-hyman.github.io/readyforit/assignmen
 
 Nell Dobbs : [Orb](https://nelldobbs.github.io/HOMEWORK/week11/) | [Code](https://github.com/nelldobbs/HOMEWORK/tree/master/week11)
 
-
 Melissa DeOliveira : [The Sun and her Flowers](https://melissadeoliveira.github.io/designinteraction/hw_week11/) | [Code](https://github.com/melissadeoliveira/designinteraction/blob/master/hw_week11/sketch.js)
 
 Ayala Tiefenbrunn : [fajsdiofjasld](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/index.html ) | [Code](https://swiftasadoe.github.io/design_interaction/homework10_tiefenbrunn/sketch.js)
+
+Janice Chen : [The Snowman Returns!](https://janicechen19.github.io/CT411_F2017/homework_nine/) | [Code](https://github.com/janicechen19/CT411_F2017/blob/master/homework_nine/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
