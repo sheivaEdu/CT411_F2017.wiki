@@ -120,7 +120,7 @@ Michelle Dines : [Expressive Eyes](https://mdines.github.io/CT411_F2017/Expressi
 
 Carlos Taylor : [Expressive Eyes](https://loscar777.github.io/school-daze/Blinking_Eye/) | [Code](https://github.com/loscar777/school-daze/blob/master/Blinking_Eye/self.js)
 
-Your Name : [Expressive Eye](https://julianacevedo.github.io/CT411-F2017/Assignment3_ExpressiveEyes/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment3_ExpressiveEyes/sketch.js)
+Julian Acevedo : [Expressive Eye](https://julianacevedo.github.io/CT411-F2017/Assignment3_ExpressiveEyes/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment3_ExpressiveEyes/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
@@ -159,6 +159,8 @@ Michelle Dines : [Hover State](https://mdines.github.io/CT411_F2017/ClickButton/
 
 Carlos Taylor: [Hover State](https://loscar777.github.io/school-daze/Homework%204/) | [Code](https://github.com/loscar777/school-daze/blob/master/Homework%204/sketch.js)
 
+Julian Acevedo : [Emo States](https://julianacevedo.github.io/CT411-F2017/Assignment4_EmoStates/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment4_EmoStates/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -195,7 +197,10 @@ Michelle Dines : [Bounce](https://mdines.github.io/CT411_F2017/Bounce/) | [Code]
 
 Carlos Taylor : [Bouncing Eye](https://loscar777.github.io/school-daze/bouncing_eye/) | [Code](https://github.com/loscar777/school-daze/tree/master/bouncing_eye)
 
+Julian Acevedo : [Bouncing Joy](https://julianacevedo.github.io/CT411-F2017/Assignment5_JoyBouncing/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment5_JoyBouncing/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+
 
 
 
@@ -216,7 +221,7 @@ Connor Hyman : [SHRED!](https://connor-hyman.github.io/readyforit/midterm_connor
 
 Chris Troiano: [UFO](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week8_Soundboard/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/blob/master/Troiano_Week8_Soundboard/sketch.js)
 
-Julian Acevedo: [Midterm](https://julianacevedo.github.io/CT411-F2017/Acevedo_Midterm01/) | [Code]()
+Julian Acevedo: [Midterm](https://julianacevedo.github.io/CT411-F2017/Acevedo_Midterm01/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Acevedo_Midterm01/sketch.js)
 
 Dadryann Lee-Morris : [Midterm](https://dleemo.github.io/CT411_DESINTER/Babies_Midterm) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Babies_Midterm/sketch.js)
 
