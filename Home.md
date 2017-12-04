@@ -315,3 +315,10 @@ Julian Acevedo : [Heart Message](https://julianacevedo.github.io/CT411-F2017/Ass
 Patrick Obando : [Today's Special](https://obandopat.github.io/CT411_Fall2017/week11_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week11_homework01/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+
+***
+**FINAL PROJECTS OF DOOOOOOM** 
+
+Ayala Tiefenbrunn : [The Gallery](https://github.com/swiftasadoe/design_interaction/tree/master/The%20Gallery/index.html) | [Code](https://github.com/swiftasadoe/design_interaction/tree/master/The%20Gallery/sketch.js)
+
+Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
