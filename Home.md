@@ -40,6 +40,7 @@ Michelle Dines : [Self Portrait](https://mdines.github.io/CT411_F2017/wk1_selfpo
 
 Carlos Taylor : [Self Portrait](https://loscar777.github.io/school-daze/New%20self%20portrait/) | [Code](https://github.com/loscar777/school-daze/blob/master/New%20self%20portrait/self.js)
 
+Julian Acevedo : [Self Portrait](https://julianacevedo.github.io/CT411-F2017/Assignment1_Portrait/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment1_Portrait/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
@@ -79,6 +80,9 @@ Michelle Dines : [Nested Loop](https://mdines.github.io/CT411_F2017/Pattern/) | 
 Carlos Taylor : [Nested Loop](https://loscar777.github.io/school-daze/homework2/) | [Code](https://github.com/loscar777/school-daze/blob/master/homework2/sketch.js)
 
 
+Julian Acevedo : [Pattern](https://julianacevedo.github.io/CT411-F2017/Assignment2_Pattern/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment2_Pattern/sketch.js)
+
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 
@@ -116,6 +120,7 @@ Michelle Dines : [Expressive Eyes](https://mdines.github.io/CT411_F2017/Expressi
 
 Carlos Taylor : [Expressive Eyes](https://loscar777.github.io/school-daze/Blinking_Eye/) | [Code](https://github.com/loscar777/school-daze/blob/master/Blinking_Eye/self.js)
 
+Your Name : [Expressive Eye](https://julianacevedo.github.io/CT411-F2017/Assignment3_ExpressiveEyes/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Assignment3_ExpressiveEyes/sketch.js)
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
