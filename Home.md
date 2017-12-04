@@ -325,4 +325,4 @@ Ayala Tiefenbrunn : [The Gallery](https://github.com/swiftasadoe/design_interact
 
 Chris Troiano : [I wanna rock](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week13_Final_v2/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/tree/master/Troiano_Week13_Final_v2)
 
-Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
+Rielly Dunn : [Final](https://riellydunn.github.io/CT411/Final/Final/Final) | [Code](https://github.com/riellydunn/CT411/blob/master/Final/sketch.js)
