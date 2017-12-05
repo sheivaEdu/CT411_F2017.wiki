@@ -272,6 +272,9 @@ Nell Dobbs : [Man and Sandwich](https://nelldobbs.github.io/HOMEWORK/revolve/) |
 
 Chris Troiano : [The Portal](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week9_HW/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/tree/master/Troiano_Week9_HW)
 
+
+Michelle Dines : [Assignment 9 Rotate](https://mdines.github.io/CT411_F2017/Rotate/) | [Code](https://github.com/mdines/CT411_F2017/blob/master/Rotate/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -293,7 +296,7 @@ Dadryann Lee-Morris : [Faces](https://dleemo.github.io/CT411_DESINTER/Self_portr
 
 Rielly Dunn : [Popcorn](https://riellydunn.github.io/CT411/wk10_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk10_assignment/index.html)
 
-Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)\
+Michelle Dines : [Parameters](https://mdines.github.io/CT411_F2017/Parameters/) | [Code](https://github.com/mdines/CT411_F2017/blob/master/Parameters/sketch.js)\
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
@@ -318,6 +321,9 @@ Patrick Obando : [Today's Special](https://obandopat.github.io/CT411_Fall2017/we
 
 Rielly Dunn : [Nicknames](https://riellydunn.github.io/CT411/wk11_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk11_assignment/sketch.js)
 
+
+Michelle Dines : [TacoTaco](https://mdines.github.io/CT411_F2017/TacoTaco/) | [Code](https://github.com/mdines/CT411_F2017/blob/master/TacoTaco/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
@@ -334,3 +340,5 @@ Patrick Obando : [Dodgeball (not done)](https://obandopat.github.io/CT411_Fall20
 Connor Hyman : [Brilliant](https://connor-hyman.github.io/readyforit/final_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/final_connorhyman/sketch.js)
 
 Janice Chen : [Just for Fun](https://janicechen19.github.io/CT411_F2017/final/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/final)
+
+Michelle Dines : [Inifinite Canvas](https://mdines.github.io/CT411_F2017/InfiniteCanvas/) | [Code](https://github.com/mdines/CT411_F2017/blob/master/InfiniteCanvas/sketch.js)
