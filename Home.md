@@ -316,6 +316,8 @@ Julian Acevedo : [Heart Message](https://julianacevedo.github.io/CT411-F2017/Ass
 
 Patrick Obando : [Today's Special](https://obandopat.github.io/CT411_Fall2017/week11_homework01/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week11_homework01/sketch.js)
 
+Rielly Dunn : [Nicknames](https://riellydunn.github.io/CT411/wk11_assignment/) | [Code](https://github.com/riellydunn/CT411/blob/master/wk11_assignment/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
 ***
