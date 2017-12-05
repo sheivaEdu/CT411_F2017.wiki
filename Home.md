@@ -328,3 +328,6 @@ Chris Troiano : [I wanna rock](https://christopher-troiano.github.io/CT411_F2017
 Rielly Dunn : [Final](https://riellydunn.github.io/CT411/Final/Final/Final) | [Code](https://github.com/riellydunn/CT411/blob/master/Final/sketch.js)
 
 Patrick Obando : [Dodgeball (not done)](https://obandopat.github.io/CT411_Fall2017/week15_final/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week15_final/index.html)
+
+Connor Hyman : [Brilliant](https://connor-hyman.github.io/readyforit/final_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/final_connorhyman/sketch.js)
+
