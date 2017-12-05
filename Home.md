@@ -333,7 +333,7 @@ Ayala Tiefenbrunn : [The Gallery](https://swiftasadoe.github.io/design_interacti
 
 Chris Troiano : [I wanna rock](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week13_Final_v2/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/tree/master/Troiano_Week13_Final_v2)
 
-Rielly Dunn : [Final](https://riellydunn.github.io/CT411/Final/Final/Final) | [Code](https://github.com/riellydunn/CT411/blob/master/Final/sketch.js)
+Rielly Dunn : [Final](https://riellydunn.github.io/CT411/Final_for_real) | [Code](https://github.com/riellydunn/CT411/blob/master/Final_for_real/sketch.js)
 
 Patrick Obando : [Dodgeball (not done)](https://obandopat.github.io/CT411_Fall2017/week15_final/) | [Code](https://github.com/ObandoPat/CT411_Fall2017/blob/master/week15_final/index.html)
 
