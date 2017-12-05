@@ -321,7 +321,7 @@ Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 ***
 **FINAL PROJECTS OF DOOOOOOM** 
 
-Ayala Tiefenbrunn : [The Gallery](https://github.com/swiftasadoe/design_interaction/tree/master/The%20Gallery/index.html) | [Code](https://github.com/swiftasadoe/design_interaction/tree/master/The%20Gallery/sketch.js)
+Ayala Tiefenbrunn : [The Gallery](https://github.com/swiftasadoe/design_interaction/The Gallery/index.html) | [Code](https://github.com/swiftasadoe/design_interaction/The Gallery)
 
 Chris Troiano : [I wanna rock](https://christopher-troiano.github.io/CT411_F2017_p5/Troiano_Week13_Final_v2/) | [Code](https://github.com/christopher-troiano/CT411_F2017_p5/tree/master/Troiano_Week13_Final_v2)
 
