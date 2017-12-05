@@ -333,3 +333,4 @@ Patrick Obando : [Dodgeball (not done)](https://obandopat.github.io/CT411_Fall20
 
 Connor Hyman : [Brilliant](https://connor-hyman.github.io/readyforit/final_connorhyman/) | [Code](https://github.com/connor-hyman/readyforit/blob/master/final_connorhyman/sketch.js)
 
+Janice Chen : [Just for Fun](https://janicechen19.github.io/CT411_F2017/final/) | [Code](https://github.com/janicechen19/CT411_F2017/tree/master/final)
