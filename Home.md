@@ -358,7 +358,7 @@ Melissa DeOliveira : [A Very Millennial Breakfast](https://melissadeoliveira.git
 Carlos Taylor : [Slavery PSA](https://loscar777.github.io/school-daze/Final_Slave_PSA_02/) | [Code](https://github.com/loscar777/school-daze/blob/master/Final_Slave_PSA_02/sketch.js)
 
 Sunghyun Bang : [ABC](
- https://shbhang.github.io/ct411_interaction/final%20project/index.html) | [Code]((https://github.com/shbhang/ct411_interaction/blob/master/final%20project/sketch.js
+ (https://shbhang.github.io/ct411_interaction/final%20project/index.html) | [Code](https://github.com/shbhang/ct411_interaction/blob/master/final%20project/sketch.js
  )
 
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
