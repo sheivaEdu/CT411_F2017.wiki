@@ -349,10 +349,9 @@ Julian Acevedo : [Global Sounds](https://julianacevedo.github.io/CT411-F2017/Ace
 
 Justine Giardina : [Fortune Teller](https://justinegiardina.github.io/CT411_designandinteraction/final/index) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/final/sketch.js)
 
-Dadryann Lee-Morris : [Galaxy](https://dleemo.github.io/CT411_DESINTER/Assignment_FINAL/
- 
- ) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_FINAL/sketch.js)
-Nell Dobbs : [Drugs](https://nelldobbs.github.io/HOMEWORK//final_coding/index/index.html) 
+Dadryann Lee-Morris : [Galaxy](https://dleemo.github.io/CT411_DESINTER/Assignment_FINAL/) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_FINAL/sketch.js)
+
+Nell Dobbs : [Drugs](https://nelldobbs.github.io/HOMEWORK//final_coding/index/index.html) | [Code] (https://github.com/nelldobbs/HOMEWORK/tree/master/final_coding)
 
 Melissa DeOliveira : [A Very Millennial Breakfast](https://melissadeoliveira.github.io/A-Very-Millennial-Breakfast/) | [Code](https://github.com/melissadeoliveira/A-Very-Millennial-Breakfast)
 
