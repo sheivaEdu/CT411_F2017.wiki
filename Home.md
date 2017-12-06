@@ -347,4 +347,6 @@ Mike Pepper : [Loner Pong](https://pepperrzz.github.io/CT411/week11_final/) | [C
 
 Julian Acevedo : [Global Sounds](https://julianacevedo.github.io/CT411-F2017/Acevedo_Final_GlobalSounds/) | [Code](https://github.com/julianacevedo/CT411-F2017/blob/master/Acevedo_Final_GlobalSounds/sketch.js)
 
+Justine Giardina : [Fortune Teller](https://justinegiardina.github.io/CT411_designandinteraction/final/index) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/final/sketch.js)
+
 
