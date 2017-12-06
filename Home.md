@@ -349,4 +349,7 @@ Julian Acevedo : [Global Sounds](https://julianacevedo.github.io/CT411-F2017/Ace
 
 Justine Giardina : [Fortune Teller](https://justinegiardina.github.io/CT411_designandinteraction/final/index) | [Code](https://github.com/justinegiardina/CT411_designandinteraction/blob/master/final/sketch.js)
 
+Dadryann Lee-Morris : [Galaxy](https://dleemo.github.io/CT411_DESINTER/Assignment_FINAL/
+ 
+ ) | [Code](https://github.com/dleemo/CT411_DESINTER/blob/master/Assignment_FINAL/sketch.js)
 
