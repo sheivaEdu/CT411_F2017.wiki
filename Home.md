@@ -361,5 +361,7 @@ Sunghyun Bang : [ABC](
  (https://shbhang.github.io/ct411_interaction/final%20project/index.html) | [Code](https://github.com/shbhang/ct411_interaction/blob/master/final%20project/sketch.js
  )
 
+Carlos Taylor: [Slavery PSA 03](https://github.com/loscar777/school-daze/tree/master/Final_Slave_PSA_03) | [Code](https://github.com/loscar777/school-daze/blob/master/Final_Slave_PSA_03/sketch.js)
+
 Your Name : [Homework Title Text](Yourlink.html) | [Code](Yourlink.html)
 
